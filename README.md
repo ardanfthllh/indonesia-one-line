@@ -8,9 +8,9 @@ A [make.fun](https://make.fun) Mini entry for **Indonesia in One Line** ($2, clo
 
 ## The entry
 
-> Wake to volcano mist drifting over rice terraces, eat nasi goreng from a street cart for a dollar, then snorkel a reef where the turtles outnumber the tourists — Indonesia isn't a trip, it's the part of your life you've been putting off.
+> Wake up to volcano mist over the rice terraces, eat nasi goreng from a street cart for a dollar, then snorkel a reef where the turtles outnumber the tourists — Indonesia isn't a trip, it's the part of your life you've been putting off.
 
-One line (237 characters) promoting Indonesia to the world through its mountains, food, beaches and people — written to make someone who has never been there want to book a ticket.
+One line (235 characters) promoting Indonesia to the world through its mountains, food, beaches and people — written to make someone who has never been there want to book a ticket.
 
 ## How it works
 

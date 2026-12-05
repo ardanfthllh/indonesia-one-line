@@ -20,7 +20,7 @@ import sys
 
 # The entry: one line, at most 280 characters.
 ENTRY = (
-    "Wake to volcano mist drifting over rice terraces, eat nasi goreng "
+    "Wake up to volcano mist over the rice terraces, eat nasi goreng "
     "from a street cart for a dollar, then snorkel a reef where the "
     "turtles outnumber the tourists \u2014 Indonesia isn't a trip, "
     "it's the part of your life you've been putting off."
